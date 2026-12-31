@@ -44,7 +44,7 @@
     "find-file-up": "^2.0.1",
     "form-data": "^4.0.6",
     "fs-extra": "^11.4.1",
-    "glob": "^14.0.3",
+    "glob": "^15.0.14",
     "inquirer": "^14.2.5",
     "js-yaml": "^5.5.0",
     "jsonwebtoken": "^9.0.3",
